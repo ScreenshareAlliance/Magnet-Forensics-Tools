@@ -11,7 +11,9 @@ Para proporcionar una referencia adicional sobre la integridad y seguridad de lo
 
 **Herramienta	Análisis de VirusTotal**
 > Encrypted Disk Detector [Ver análisis](https://www.virustotal.com/gui/file/de3fc8f41d498d2108dfd52de8e6200c6271bb45f3fbd6da5e4c7c648a5bb5b8)
+
 > Magnet RAM Capture [Ver análisis](https://www.virustotal.com/gui/file/72dc1ba6ddc9d572d70a194ebdf6027039734ecee23a02751b0b3b3c4ea430de)
+
 > DumpIt [Ver análisis](https://www.virustotal.com/gui/file/6a484c1db7718949c7027abde97e164c7e7e4e4214e3e29fe48ac4364c0cd23c)
 
 ## Aviso legal y atribuciones
