@@ -18,3 +18,8 @@ Para proporcionar una referencia adicional sobre la integridad y seguridad de lo
 - Este repositorio no desarrolla, modifica ni reclama la propiedad de las herramientas distribuidas.
 - Se recomienda descargar los programas directamente desde el sitio oficial del fabricante siempre que sea posible.
 - El uso de estas herramientas debe realizarse de acuerdo con sus respectivas licencias, términos de uso y legislación aplicable.
+
+## Soporte y reportes
+Si alguna de las herramientas disponibles en este repositorio deja de funcionar, presenta algún error o tiene problemas durante su ejecución, agradeceremos que se pongan en contacto con nosotros. También pueden abrir un Issue en este repositorio de GitHub para reportar problemas, comunicar errores o solicitar asistencia.
+
+Agradecemos cualquier reporte que nos ayude a mantener este repositorio actualizado y funcional.
